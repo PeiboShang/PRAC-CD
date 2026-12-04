@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# data and weights are NOT distributed with this repository
+data/
+pretrained/
+*.pth
+*.pt
+*.ckpt
+
+# training outputs
+work_dirs/
+outputs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
