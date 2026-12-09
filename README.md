@@ -261,15 +261,7 @@ figures can be re-exported at higher resolution for production.
 
 ---
 
-## 11. Acknowledgements
-
-This work was supported in part by the National Natural Science Foundation of
-China under Grant 62502242, in part by the Science and Technology Research
-Project of Henan Province under Grants 252102210019, 262102211069 and
-262102311248, in part by the Doctoral Research Start-up Fund Project at Nanyang
-Institute of Technology under Grant NGBJ-2023-32, and in part by the
-Interdisciplinary Sciences Project of Nanyang Institute of Technology under
-Grant NGJC-2022-01.
+## 11. Third-Party Components
 
 The RWKV-UNet encoder and the Open-CD framework are used under their
 respective licenses.
