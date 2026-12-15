@@ -244,13 +244,13 @@ figures can be re-exported at higher resolution for production.
 
 ---
 
-## 11. Third-Party Components
+## 10. Third-Party Components
 
 The RWKV-UNet encoder and the Open-CD framework are used under their
 respective licenses.
 
 ---
 
-## 12. License
+## 11. License
 
 MIT License. See [LICENSE](LICENSE).
