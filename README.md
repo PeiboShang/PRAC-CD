@@ -2,8 +2,8 @@
 
 Official PyTorch implementation of
 
-> **PRAC-CD: Parameter-Efficient Adaptation of a Pretrained RWKV Encoder With
-> Cross-Scale Consensus Filtering for Remote Sensing Change Detection**
+> **PRAC-CD: A Lightweight RWKV Network for Remote Sensing Change Detection
+> via Cross-Temporal Exchange and Cross-Scale Consensus Filtering**
 > Dongen Guo, Peibo Shang, Jiahao Wang, Jingyun Zhang, Minghao Li, and Ziqi Jia
 > *IEEE Transactions on Geoscience and Remote Sensing* (submitted)
 
@@ -248,9 +248,9 @@ figures can be re-exported at higher resolution for production.
 
 ```bibtex
 @article{guo2026pracd,
-  title   = {PRAC-CD: Parameter-Efficient Adaptation of a Pretrained RWKV
-             Encoder With Cross-Scale Consensus Filtering for Remote Sensing
-             Change Detection},
+  title   = {PRAC-CD: A Lightweight RWKV Network for Remote Sensing Change
+             Detection via Cross-Temporal Exchange and Cross-Scale Consensus
+             Filtering},
   author  = {Guo, Dongen and Shang, Peibo and Wang, Jiahao and Zhang, Jingyun
              and Li, Minghao and Jia, Ziqi},
   journal = {IEEE Transactions on Geoscience and Remote Sensing},
