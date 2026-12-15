@@ -244,23 +244,6 @@ figures can be re-exported at higher resolution for production.
 
 ---
 
-## 10. Citation
-
-```bibtex
-@article{guo2026pracd,
-  title   = {PRAC-CD: A Lightweight RWKV Network for Remote Sensing Change
-             Detection via Cross-Temporal Exchange and Cross-Scale Consensus
-             Filtering},
-  author  = {Guo, Dongen and Shang, Peibo and Wang, Jiahao and Zhang, Jingyun
-             and Li, Minghao and Jia, Ziqi},
-  journal = {IEEE Transactions on Geoscience and Remote Sensing},
-  year    = {2026},
-  note    = {Under review}
-}
-```
-
----
-
 ## 11. Third-Party Components
 
 The RWKV-UNet encoder and the Open-CD framework are used under their
