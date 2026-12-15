@@ -43,8 +43,8 @@ Single-seed training (seed 3407), unified protocol, `256 x 256` inputs.
 | WHU-CD   | 94.72 | 89.96 |
 | SYSU-CD  | 84.37 | 72.97 |
 
-Comparison numbers in the paper are quoted from the original publications or
-their public implementations; see the paper for the full table.
+All compared methods were retrained from their public implementations under
+the same splits and training settings; see the paper for the full table.
 
 ---
 
