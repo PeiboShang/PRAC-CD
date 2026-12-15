@@ -67,7 +67,7 @@ PRAC-CD/
 │       └── wkv_cuda.cu
 ├── datasets/lists/              # train/val/test file lists (LEVIR, WHU, SYSU)
 ├── figures/                     # architecture figures (paper Fig. 1-3)
-│   └── source/                  # editable PPTX / vector PDF of the figures
+│   └── source/                  # editable PPTX of all figure panels
 └── work_dirs/                   # created at run time (not tracked)
 ```
 
@@ -239,7 +239,7 @@ class is evaluated against the binary label map.
 (a) overall architecture, (b) SE/CE exchange, (c) CSCF.
 `figures/fig1_architecture.png`, `fig2_sece.png` and `fig3_cscf.png` are the
 individual panels used in the manuscript.
-Editable sources (`figures/source/*.pptx`, `*.pdf`) are provided so that the
+The editable source (`figures/source/prac_cd_figures.pptx`) is provided so that the
 figures can be re-exported at higher resolution for production.
 
 ---
