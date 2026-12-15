@@ -1,16 +1,14 @@
 # Figure sources
 
-Editable sources of the manuscript figures, kept so that the panels can be
-re-exported at higher resolution (IEEE production requires >= 600 dpi for
-line-art figures).
+`prac_cd_figures.pptx` is the single editable source for the manuscript figures:
 
-| File | Content |
-|---|---|
-| `architecture.pptx` | Fig. 1, overall architecture (panel a) |
-| `sece_cscf.pptx`   | Fig. 2 and Fig. 3, SE/CE exchange (panel b) and CSCF (panel c) |
-| `sece_cscf.pdf`    | vector PDF of panels (b) and (c) |
+| Slide | Content | Repository raster |
+|---|---|---|
+| 2 | Fig. 1, overall architecture with the encoder, fusion and decoder block panels | `figures/fig1_architecture.png`, `figures/architecture.png` (panel a) |
+| 3 | Fig. 3, cross-scale consensus filter (CSCF) | `figures/fig3_cscf.png` (panel c) |
+| 4 | Fig. 2, SE/CE exchange | `figures/fig2_sece.png` (panel b) |
 
-Exported rasters used in this repository:
+Slide 1 holds an earlier stand-alone CSCF drawing and is kept for reference only.
 
-* `figures/architecture.png` - complete three-panel figure (a)(b)(c)
-* `figures/fig1_architecture.png`, `fig2_sece.png`, `fig3_cscf.png` - individual panels
+The rasters in `figures/` were exported from these slides at 300 dpi and cropped
+to the drawing boundary. Re-export at 600 dpi or higher before production.
